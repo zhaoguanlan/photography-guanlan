@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>作品 | Guanlan Photography</title>
+    <meta name="description" content="Guanlan Photography 作品集：杭州校园、天台、双人、毕业照与人像摄影。" />
+    <meta property="og:title" content="作品 | Guanlan Photography" />
+    <meta property="og:image" content="assets/photography/xhs-19.webp" />
+    <link rel="stylesheet" href="assets/css/styles.css" />
+  </head>
+  <body data-page="works">
+    <header class="site-header" data-header>
+      <a class="brand" href="index.html" aria-label="Guanlan Photography home">
+        <span>Guanlan</span>
+        <small>Photography</small>
+      </a>
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="index.html">首页</a>
+        <a href="works.html">作品</a>
+        <a href="pricing.html">价格</a>
+      </nav>
+      <a class="nav-cta" href="https://www.xiaohongshu.com/user/profile/5e970e25000000000100b676?tab=note&subTab=note" target="_blank" rel="noreferrer">预约咨询</a>
+      <button class="menu-toggle" type="button" aria-label="Open menu" data-menu-toggle>
+        <span></span>
+        <span></span>
+      </button>
+    </header>
+
+    <main>
+      <section class="page-hero works-hero">
+        <div>
+          <p class="eyebrow">Portfolio</p>
+          <h1>作品</h1>
+        </div>
+        <p>按校园、天台、双人、毕业照和其他五类浏览。点击任意一组后，可以在同组照片内连续切换。</p>
+      </section>
+
+      <section class="section-wrap gallery-page">
+        <div class="filter-bar" aria-label="Gallery filters">
+          <button class="filter-button is-active" type="button" data-filter="all">全部</button>
+          <button class="filter-button" type="button" data-filter="campus">校园</button>
+          <button class="filter-button" type="button" data-filter="rooftop">天台</button>
+          <button class="filter-button" type="button" data-filter="duo">双人</button>
+          <button class="filter-button" type="button" data-filter="graduation">毕业照</button>
+          <button class="filter-button" type="button" data-filter="other">其他</button>
+        </div>
+        <div class="masonry-grid" data-gallery="works"></div>
+      </section>
+
+      <section class="booking-band">
+        <div>
+          <p class="section-kicker">Hangzhou / Available by Appointment</p>
+          <h2>想拍哪一类，可以直接带着参考图来聊。</h2>
+        </div>
+        <a class="button button-light" href="pricing.html">查看价格</a>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div>
+        <strong>Guanlan Photography</strong>
+        <p>Hangzhou based portrait photographer.</p>
+      </div>
+      <a href="https://www.xiaohongshu.com/user/profile/5e970e25000000000100b676?tab=note&subTab=note" target="_blank" rel="noreferrer">小红书：山岚</a>
+    </footer>
+
+    <div class="lightbox" data-lightbox aria-hidden="true">
+      <button class="lightbox-close" type="button" aria-label="Close" data-lightbox-close>×</button>
+      <button class="lightbox-nav lightbox-prev" type="button" aria-label="Previous image" data-lightbox-prev>‹</button>
+      <figure>
+        <img src="assets/photography/xhs-01.webp" alt="" data-lightbox-image />
+        <figcaption data-lightbox-caption></figcaption>
+      </figure>
+      <button class="lightbox-nav lightbox-next" type="button" aria-label="Next image" data-lightbox-next>›</button>
+    </div>
+
+    <script src="assets/js/gallery-data.js"></script>
+    <script src="assets/js/site.js"></script>
+  </body>
+</html>

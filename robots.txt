@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://zhaoguanlan.github.io/photography-guanlan/sitemap.xml
