@@ -37,9 +37,10 @@ The expected public URL is:
 
 `https://zhaoguanlan.github.io/photography-guanlan/`
 
-To publish:
+Publishing is configured through GitHub Pages with source `main` / `/root`.
 
-1. Create a public GitHub repository named `photography-guanlan`.
-2. From this folder, run `git push -u origin main`.
-3. In GitHub, open Settings -> Pages and set the source to `main` / `/root`.
-4. Wait for Pages to finish publishing, then open the URL above.
+After future changes, run:
+
+`git push`
+
+Then wait for Pages to finish publishing and open the URL above.
